@@ -1,0 +1,34 @@
+* `/`
+  * `FrontPage`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/home`
+  * `FlashcardSetIndex`
+    * `FlashcardSetIndexItem`
+  * `QuestionIndex`
+    * `QuestionIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `FlashcardSetIndex`
+    * `FlashcardSetIndexItem`
+* `/flashcardSets/new`
+  * `flashcardSetForm`
+* `/flashcardSets/:flashcardSetId`
+  * `flashcardSetShow`
+* `/flashcardSets/:flashcardSetId/edit`
+  * `flashcardSetForm`
+* `/flashcards`
+  * `flashcardIndex`
+    * `flashcardIndexItem`
+* `/flashcards/new`
+  * `flashcardForm`
+* `/flashcards/:flashcardId`
+  * `flashcardShow`
+* `/flashcards/:flashcardId/edit`
+  * `flashcardForm`
+* `/question/new`
+  * `questionForm`
+* `/question/:questionId`
+  * `questionShow`
