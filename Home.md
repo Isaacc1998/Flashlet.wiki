@@ -1,4 +1,4 @@
-Welcome to the AA-FullStack-Project wiki!
+Welcome to the Flashlet wiki!
 
 1) Hosting on Heroku
 2) User account creation, login, and guest login
