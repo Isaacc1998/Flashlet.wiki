@@ -1,10 +1,13 @@
-`**users**`
+# HTML
+  * `GET /` - `StaticPagesController#root`
+# API Endpoints
+`users`
 
   * `GET /api/users` - returns the user's displayed flashcard sets and 
      questions, and used for User search feature
   * `POST /api/users` - sign up
 
-`**session**`
+`session`
 
   * `POST /api/session` - log in
   * `DELETE /api/session` - logout
@@ -18,7 +21,7 @@
   * `PATCH /api/flashcardSets/:id` - edit a flashcard set
   * `DELETE /api/flashcardSets/:id` - remove a flashcard set
 
-'flashcards'
+`flashcards`
 
   * `POST /api/flashcards` - creates a flashcard
   * `PATCH /api/flashcards/:id` - edit a flashcard
