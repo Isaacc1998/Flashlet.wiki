@@ -1,6 +1,6 @@
 ## Schema
 
-**`users`**
+`users`
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
@@ -18,7 +18,7 @@ Column Name | Data Type | Details
 * `has_many questions`
 * `has_many answers`
 
-`**flashcard**`
+`flashcard`
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
@@ -32,7 +32,7 @@ Column Name | Data Type | Details
 * index on `set_id`
 * `belongs_to flashcard_set`
 
-`**flashcard_set**`
+`flashcard_set`
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
@@ -46,7 +46,7 @@ Column Name | Data Type | Details
 * `belongs_to author`
 * `has_many flashcards`
 
-`**question**`
+`question`
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
@@ -60,7 +60,7 @@ Column Name | Data Type | Details
 * `belongs_to author`
 * `has_many answers`
 
-`**answer**`
+`answer`
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
