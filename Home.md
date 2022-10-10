@@ -1,4 +1,5 @@
 Welcome to the Flashlet wiki!
+[Live Link]( https://isaacc1998.github.io/Flashlet/)
 
   * [MVP list](https://github.com/Isaacc1998/Flashlet/wiki/MVP-List)
   * [Schema](https://github.com/Isaacc1998/Flashlet/wiki/Schema)
